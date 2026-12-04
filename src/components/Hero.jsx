@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 import { CheckCircle2, Star, ArrowRight } from "lucide-react";
 import LeadForm from "./LeadForm";
-import mascot from "../assets/Iec-hero.png";
+import mascot from "../assets/iec.png";
 import secureIcon from "../assets/card.png";
 import speedIcon from "../assets/card2.png";
 import supportIcon from "../assets/card3.png";

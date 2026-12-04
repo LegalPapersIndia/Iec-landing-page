@@ -241,7 +241,7 @@ const BUSINESS_TYPES = [
   "Others",
 ];
 
-const BUSINESS_ACTIVITIES = ["Trading", "Manufacturing", "Services", "Other"];
+const NATURE_OF_BUSINESS = ["Trading", "Manufacturing", "Services", "Other"];
 
 const STEPS = ["Contact", "Business", "Verify"];
 
@@ -354,7 +354,7 @@ export default function LeadForm({ variant = "card" }) {
     state: "",
     // step 2 (optional)
     businessType: "",
-    businessActivity: "",
+    natureOfBusiness: "",
     address: "",
     pan: "",
   });
@@ -607,10 +607,10 @@ export default function LeadForm({ variant = "card" }) {
               />
 
               <Dropdown
-                value={form.businessActivity}
-                options={BUSINESS_ACTIVITIES}
-                placeholder="Business Activity (optional)"
-                onSelect={(v) => setField("businessActivity", v)}
+                value={form.natureOfBusiness}
+                options={NATURE_OF_BUSINESS}
+                placeholder="Nature of Business (optional)"
+                onSelect={(v) => setField("natureOfBusiness", v)}
               />
 
               <input
